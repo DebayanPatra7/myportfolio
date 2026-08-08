@@ -621,7 +621,7 @@ function App() {
         {/* ===== HEADER ===== */}
         <Header>
           <ProfileCircle>
-            <div className="inner"><img src="/Photo.png" alt="Portfolio Photo" /></div>
+            <div className="inner"><img src="/Photo.png" alt="Debayan Patra" /></div>
           </ProfileCircle>
           <h1>Debayan Patra</h1>
           <p className="subtitle">✦ FULL STACK DEVELOPER ✦</p>
@@ -725,7 +725,7 @@ interface designed with CSS. JavaScript handles the API</p>
             </div>
             <div className="project-links">
               {/* <a href="#" target="_blank">🔗 Live Demo</a> */}
-              <a href="https://github.com/DebayanPatra7/Weather-App" target="_blank">🐙 GitHub</a>
+              <a href="https://github.com/DebayanPatra7/Weather-App" target="_blank" rel="noreferrer">🐙 GitHub</a>
             </div>
           </ProjectCard>
 
@@ -743,7 +743,7 @@ integration, and logging.</p>
             </div>
             <div className="project-links">
               {/* <a href="#" target="_blank">🔗 Live Demo</a> */}
-              <a href="https://github.com/DebayanPatra7" target="_blank">🐙 GitHub</a>
+              <a href="https://github.com/DebayanPatra7" target="_blank" rel="noreferrer">🐙 GitHub</a>
             </div>
           </ProjectCard>
 
@@ -761,7 +761,7 @@ digital education, engaging assessment tools are crucial.</p>
             </div>
             <div className="project-links">
               {/* <a href="#" target="_blank">🔗 Live Demo</a> */}
-              <a href="https://github.com/Jshelper307/collegeQuizApp" target="_blank">🐙 GitHub</a>
+              <a href="https://github.com/Jshelper307/collegeQuizApp" target="_blank" rel="noreferrer">🐙 GitHub</a>
             </div>
           </ProjectCard>
 
@@ -783,7 +783,7 @@ digital education, engaging assessment tools are crucial.</p>
             </div>
             <div className="project-links">
               {/* <a href="#" target="_blank">🔗 Live Demo</a> */}
-              <a href="https://github.com/DebayanPatra7" target="_blank">🐙 GitHub</a>
+              <a href="https://github.com/DebayanPatra7" target="_blank" rel="noreferrer">🐙 GitHub</a>
             </div>
           </ProjectCard>
 
@@ -800,7 +800,7 @@ digital education, engaging assessment tools are crucial.</p>
             </div>
             <div className="project-links">
               {/* <a href="#" target="_blank">🔗 Live Demo</a> */}
-              <a href="#" target="_blank">🐙 GitHub</a>
+              <a href="#" target="_blank" rel="noreferrer">🐙 GitHub</a>
             </div>
           </ProjectCard>
         </GlassCard>
@@ -823,7 +823,7 @@ digital education, engaging assessment tools are crucial.</p>
           <ProjectCard>
             <div className="project-header">
               <h3></h3>
-              <span className="project-date"><a href="https://www.routledge.com/Emerging-Trends-in-Smart-Computing-Communication-and-Automation/Biswas-Banerjee-Bhattacharyya-De-Sarigiannidis-Platos-Asad/p/book/9781041411529" target="_blank">click me</a></span>
+              <span className="project-date"><a href="https://www.routledge.com/Emerging-Trends-in-Smart-Computing-Communication-and-Automation/Biswas-Banerjee-Bhattacharyya-De-Sarigiannidis-Platos-Asad/p/book/9781041411529" target="_blank" rel="noreferrer">click me</a></span>
             </div>
             <p>
               Paper publication on the topic of QuizMania: Real – Time web Platform for Enhancing Teaching, Learning and Self -Assessment for Students
