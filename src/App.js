@@ -800,7 +800,7 @@ digital education, engaging assessment tools are crucial.</p>
             </div>
             <div className="project-links">
               {/* <a href="#" target="_blank">🔗 Live Demo</a> */}
-              <a href="#" target="_blank" rel="noreferrer">🐙 GitHub</a>
+              <a href="https://github.com/DebayanPatra7/myportfolio" target="_blank" rel="noreferrer">🐙 GitHub</a>
             </div>
           </ProjectCard>
         </GlassCard>
@@ -815,14 +815,11 @@ digital education, engaging assessment tools are crucial.</p>
           
           <ProjectCard>
             <div className="project-header">
-              <h3> </h3>
-              <span className="project-date">2023</span>
             </div>
             <p>Finalist of the Smart Indian Hackathon 2023</p>
           </ProjectCard>
           <ProjectCard>
             <div className="project-header">
-              <h3></h3>
               <span className="project-date"><a href="https://www.routledge.com/Emerging-Trends-in-Smart-Computing-Communication-and-Automation/Biswas-Banerjee-Bhattacharyya-De-Sarigiannidis-Platos-Asad/p/book/9781041411529" target="_blank" rel="noreferrer">click me</a></span>
             </div>
             <p>
